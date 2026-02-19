@@ -1,0 +1,64 @@
+
+
+/* category */
+.category-box{
+    background:white;
+    border-radius:12px;
+    padding:25px;
+    transition:.3s;
+      width:70px;
+      height:70px;
+      object-fit:cover;
+      border-radius:50%;
+      border:2px solid #eee;
+}
+.category-box:hover{
+    transform:translateY(-6px);
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+/* Footer base tweaks */
+footer {
+  font-size: 14px;
+}
+
+/* Links hover */
+footer a:hover {
+  color: #fff !important;
+}
+
+/* Mobile view improvements */
+@media (max-width: 576px) {
+  footer {
+    text-align: center;
+  }
+
+  footer .row > div {
+    margin-bottom: 1rem;
+  }
+
+  footer h4,
+  footer h6 {
+    margin-bottom: 8px;
+  }
+
+  footer ul {
+    padding-left: 0;
+  }
+
+  footer ul li {
+    margin-bottom: 6px;
+  }
+
+  footer .d-flex {
+    justify-content: center;
+  }
+
+  footer .fs-5 {
+    font-size: 20px;
+    padding: 6px;
+  }
+
+  footer p {
+    margin-bottom: 6px;
+  }
+}
